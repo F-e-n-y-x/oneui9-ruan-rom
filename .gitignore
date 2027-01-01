@@ -1,0 +1,8 @@
+*.img
+*.zip
+*.log
+platform-tools/
+Installer-Windows.exe
+installer-linux
+installer-mac-*
+unfinished.json

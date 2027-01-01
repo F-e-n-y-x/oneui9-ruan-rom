@@ -1,0 +1,22 @@
+name: Something does not work
+description: A problem on a tablet that already runs One UI 9
+body:
+  - type: dropdown
+    id: model
+    attributes: {label: Tablet, options: [Redmi Pad Pro 5G, POCO Pad 5G]}
+    validations: {required: true}
+  - type: input
+    id: release
+    attributes: {label: Release, placeholder: Public Release 1}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What happens, description: What did you do, what did you expect, and what happened instead?}
+    validations: {required: true}
+  - type: dropdown
+    id: often
+    attributes: {label: How often, options: [Every time, Sometimes, Once]}
+    validations: {required: true}
+  - type: textarea
+    id: extra
+    attributes: {label: Screenshots or other details, description: "Hide your phone number, IMEI and serial number first."}

@@ -1,0 +1,22 @@
+name: The installer stopped
+description: Installing or updating did not finish
+body:
+  - type: dropdown
+    id: model
+    attributes: {label: Tablet, options: [Redmi Pad Pro 5G, POCO Pad 5G]}
+    validations: {required: true}
+  - type: dropdown
+    id: pc
+    attributes: {label: Computer, options: [Windows, Linux, macOS]}
+    validations: {required: true}
+  - type: input
+    id: before
+    attributes: {label: System on the tablet before, placeholder: "For example HyperOS OS3.0.305.0, or One UI 8.5"}
+    validations: {required: true}
+  - type: textarea
+    id: message
+    attributes: {label: Last message in the installer}
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes: {label: installer-log.txt, description: Drag the file here. It does not contain your serial number.}
